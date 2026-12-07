@@ -7,7 +7,7 @@ public class array{
     for(int i = 0;i<5;i++){
         arr[i]=sc.nextInt();
     }
-    System.out.println("the array elements array");
+    System.out.println("the array elements are:");
     for(int i=0;i<5;i++){
         System.out.println(arr[i]);
     }
